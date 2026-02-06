@@ -76,14 +76,6 @@
 
 ---
 
-## 📊 GitHub Analytics
-
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=luiscidrao&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=luiscidrao&layout=compact&langs_count=8&theme=tokyonight"/>
-</div>
-
----
 
 ## 💼 Professional Focus
 
@@ -177,14 +169,6 @@ Currently exploring **Senior/Tech Lead positions** in:
 
 ---
 
-## 📊 Estatísticas GitHub
-
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=luiscidrao&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=luiscidrao&layout=compact&langs_count=8&theme=tokyonight"/>
-</div>
-
----
 
 ## 💼 Foco Profissional
 
